@@ -26,7 +26,7 @@ Side threads cannot edit files, run shell commands, or call subagents or MCP too
 
 ## Project status
 
-Actively maintained, with releases below 1.0 (the npm badge shows the current version). It needs Node 22.19 or newer and Pi 1.5.2 or newer, and is tested with Pi 1.6.0. Newer Pi versions are allowed but not yet verified. Before 1.0, a minor release can include breaking changes, so read the [update notes](docs/installation.md#updates-and-rollback) before upgrading.
+Actively maintained, with releases below 1.0 (the npm badge shows the current version). It needs Node 22.19 or newer and Pi 1.5.2 or newer, and is tested with Pi 1.6.1. Newer Pi versions are allowed but not yet verified. Before 1.0, a minor release can include breaking changes, so read the [update notes](docs/installation.md#updates-and-rollback) before upgrading.
 
 ## Install
 

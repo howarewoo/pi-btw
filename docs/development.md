@@ -25,7 +25,7 @@ for a one-invocation trial without changing package settings. The package loads 
 `index.ts` entry point; source modules, README, these docs pages and their images, changelog, and
 license are included in its install contents.
 
-`npm test` uses the real pinned Pi 1.6.0 SDK with a deterministic provider fixture. It checks
+`npm test` uses the real pinned Pi 1.6.1 SDK with a deterministic provider fixture. It checks
 tool declarations and execution/rejection, context isolation, concurrency, stop, restore/branch
 fencing, commands, copy filtering, Unicode/narrow/wide hub rendering, release metadata,
 changelog generation and publication safeguards. `npm run typecheck` checks source and fixtures.
@@ -42,7 +42,7 @@ checks pinned Pi loading and the noninteractive command boundary. These do not p
 A small offline model fixture in `test/interactive-fixture.ts` is available for isolated
 manual TUI checks; it is not installed with the package. Automated SDK tests and an offline
 TUI smoke do not establish live-provider compatibility or every terminal/clipboard backend.
-Pi 1.5.2 is the minimum supported version and Pi 1.6.0 the tested host, not an exact-version
+Pi 1.5.2 is the minimum supported version and Pi 1.6.1 the tested host, not an exact-version
 requirement. Newer Pi versions are allowed; later versions have not yet been verified, and
 future breaking SDK changes may require an extension update.
 
