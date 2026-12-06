@@ -16,8 +16,8 @@ live model calls. The repository workflows do not publish on ordinary main-branc
   a breaking release.
 - This pipeline publishes stable versions to npm's `latest` channel. Prerelease versions
   are rejected until a separate channel policy is added.
-- **Minimum supported host: Pi 1.5.2. Tested host: Pi 1.6.1.** Development SDK packages are
-  pinned to exactly 1.6.1, and the automated tests and package smoke test run against that
+- **Minimum supported host: Pi 1.5.2. Tested host: Pi 1.8.0.** Development SDK packages are
+  pinned to exactly 1.8.0, and the automated tests and package smoke test run against that
   version. Users may run newer Pi versions; the development pins do not constrain the
   installed host, but newer versions are not a tested compatibility guarantee and future
   breaking SDK changes may require an extension update. Wildcard host peer dependencies are
@@ -168,7 +168,7 @@ commit is listed instead of its branch commits, and rebase merges may produce mu
    These instructions describe maintainer actions; local checks do not commit or publish.
 
 CI runs all checks and the package smoke test on Node 22.19.0 and Node 24. It uses pinned Pi
-1.6.1 development packages, not an implied matrix of all Pi versions. `prepublishOnly` runs
+1.8.0 development packages, not an implied matrix of all Pi versions. `prepublishOnly` runs
 the local gates for a direct source-directory publish; verified-tarball publication deliberately
 uses `--ignore-scripts` only after those gates.
 
