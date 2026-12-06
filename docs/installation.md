@@ -7,7 +7,7 @@ updates, pinned versions and rollback. For a first run, start with the
 ## Requirements and install sources
 
 Requires **Node 22.19+**, **Pi 1.5.2 or newer** and a working model/provider login.
-Tested host: Pi 1.6.1; newer versions are allowed, not guaranteed compatible. Review
+Tested host: Pi 1.8.0; newer versions are allowed, not guaranteed compatible. Review
 extension source before installing: extensions themselves run with Pi's operating-system
 permissions.
 
