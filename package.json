@@ -54,7 +54,7 @@
     "@earendil-works/pi-coding-agent": "1.6.1",
     "@earendil-works/pi-tui": "1.6.1",
     "@types/node": "26.6.11",
-    "oxfmt": "0.80.0",
+    "oxfmt": "0.81.0",
     "oxlint": "1.94.0",
     "typescript": "7.0.2"
   },
