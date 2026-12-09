@@ -43,13 +43,15 @@ read-only when this guide was written:
 
 The npm trusted publisher for **`@howarewoo/pi-btw` → Settings → Trusted publishing** must
 keep these values. Keep the workflow filename unchanged; renaming it breaks publication.
+The repository moved to `woostack-labs/pi-btw`, so a trusted publisher still naming the previous
+owner must be updated on npmjs.com before the next release.
 
-| Field                | Value         |
-| -------------------- | ------------- |
-| Organization or user | `howarewoo`   |
-| Repository           | `pi-btw`      |
-| Workflow filename    | `release.yml` |
-| Environment name     | `npm`         |
+| Field                | Value           |
+| -------------------- | --------------- |
+| Organization or user | `woostack-labs` |
+| Repository           | `pi-btw`        |
+| Workflow filename    | `release.yml`   |
+| Environment name     | `npm`           |
 
 The workflow uses GitHub-hosted runners, Node 24 and `id-token: write`; no `NPM_TOKEN` secret is
 used. The publish helper refuses nonempty `NPM_TOKEN`/`NODE_AUTH_TOKEN` variables, requires a

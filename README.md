@@ -34,7 +34,7 @@ Actively maintained, with releases below 1.0 (the npm badge shows the current ve
 pi install npm:@howarewoo/pi-btw
 ```
 
-To install from Git instead, run `pi install git:github.com/howarewoo/pi-btw`. Register only one source, or Pi loads the extension twice. Extensions run with Pi's operating-system permissions, so review the source before installing.
+To install from Git instead, run `pi install git:github.com/woostack-labs/pi-btw`. Register only one source, or Pi loads the extension twice. Extensions run with Pi's operating-system permissions, so review the source before installing.
 
 Restart Pi, or run `/reload` in an idle session. Then run `/btw` with no prompt: the empty hub opens without a model request, which shows the extension is loaded. Press Esc to close it. See [installation and updates](docs/installation.md) for pinned versions, rollback and replacing the older unscoped `pi-btw` extension.
 
@@ -70,15 +70,15 @@ In the hub, Ctrl+S stops only the selected thread's request, and Ctrl+Y copies i
 
 ## Documentation
 
-| Topic                                                                        | What it covers                                                           |
-| ---------------------------------------------------------------------------- | ------------------------------------------------------------------------ |
-| [Using the hub](docs/hub.md)                                                 | Commands, layouts, keys, scrolling, stopping and copying                 |
-| [Context and read-only boundary](docs/read-only-boundary.md)                 | The context snapshot, model inheritance and the four allowed tools       |
-| [Persistence and recovery](docs/persistence.md)                              | Where threads are saved, restore after reload, branches and long threads |
-| [Installation and updates](docs/installation.md)                             | Host support, install sources, updates, rollback and the old extension   |
-| [Local development](docs/development.md)                                     | Checks, tests, the package smoke test and README illustrations           |
-| [Releases](docs/releases.md) and [changelog](CHANGELOG.md)                   | Versioning, compatibility policy, publishing and user-facing changes     |
-| [Security policy](https://github.com/howarewoo/pi-btw/blob/main/SECURITY.md) | Vulnerability reporting and trust boundaries                             |
+| Topic                                                                            | What it covers                                                           |
+| -------------------------------------------------------------------------------- | ------------------------------------------------------------------------ |
+| [Using the hub](docs/hub.md)                                                     | Commands, layouts, keys, scrolling, stopping and copying                 |
+| [Context and read-only boundary](docs/read-only-boundary.md)                     | The context snapshot, model inheritance and the four allowed tools       |
+| [Persistence and recovery](docs/persistence.md)                                  | Where threads are saved, restore after reload, branches and long threads |
+| [Installation and updates](docs/installation.md)                                 | Host support, install sources, updates, rollback and the old extension   |
+| [Local development](docs/development.md)                                         | Checks, tests, the package smoke test and README illustrations           |
+| [Releases](docs/releases.md) and [changelog](CHANGELOG.md)                       | Versioning, compatibility policy, publishing and user-facing changes     |
+| [Security policy](https://github.com/woostack-labs/pi-btw/blob/main/SECURITY.md) | Vulnerability reporting and trust boundaries                             |
 
 ## License
 

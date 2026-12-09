@@ -17,7 +17,7 @@ Install from npm:
 pi install npm:@howarewoo/pi-btw
 ```
 
-Alternatively, install from Git with `pi install git:github.com/howarewoo/pi-btw`.
+Alternatively, install from Git with `pi install git:github.com/woostack-labs/pi-btw`.
 Use only one source: when switching between npm, Git or a local checkout, remove the
 previously registered source first so Pi does not load the extension twice.
 
@@ -47,7 +47,7 @@ pi update --extensions
 ```
 
 Plain `pi update` updates Pi itself, not installed extension packages. For a Git installation,
-use `pi update git:github.com/howarewoo/pi-btw`, matching the source you registered.
+use `pi update git:github.com/woostack-labs/pi-btw`, matching the source you registered.
 An unpinned Git source tracks the repository's default branch, including unreleased commits.
 
 For a reproducible npm installation or rollback, select an exact published version. Replace
@@ -58,7 +58,7 @@ For a reproducible npm installation or rollback, select an exact published versi
 pi install npm:@howarewoo/pi-btw@<version>
 ```
 
-For Git, select a published tag: `pi install git:github.com/howarewoo/pi-btw@v<version>`.
+For Git, select a published tag: `pi install git:github.com/woostack-labs/pi-btw@v<version>`.
 Exact npm versions and Git tags stay pinned; updating does not advance them to the next release.
 Install a different version explicitly to change the pin.
 

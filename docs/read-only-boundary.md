@@ -29,5 +29,5 @@ This is a capability restriction, **not a filesystem sandbox**: the four tools c
 local paths accessible to Pi, including paths outside the working directory. The extension
 itself and the model provider remain trusted code. Do not ask it to read secrets.
 
-See the [security policy](https://github.com/howarewoo/pi-btw/blob/main/SECURITY.md) for
+See the [security policy](https://github.com/woostack-labs/pi-btw/blob/main/SECURITY.md) for
 vulnerability reporting and trust boundaries.

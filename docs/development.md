@@ -7,7 +7,7 @@ also read the [release guide](releases.md).
 From a source checkout:
 
 ```sh
-git clone https://github.com/howarewoo/pi-btw.git
+git clone https://github.com/woostack-labs/pi-btw.git
 cd pi-btw
 npm ci --ignore-scripts
 npm run lint
