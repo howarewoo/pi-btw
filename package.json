@@ -11,15 +11,15 @@
     "side-chat",
     "side-conversation"
   ],
-  "homepage": "https://github.com/howarewoo/pi-btw#readme",
+  "homepage": "https://github.com/woostack-labs/pi-btw#readme",
   "bugs": {
-    "url": "https://github.com/howarewoo/pi-btw/issues"
+    "url": "https://github.com/woostack-labs/pi-btw/issues"
   },
   "license": "MIT",
   "author": "Adam Woo",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/howarewoo/pi-btw.git"
+    "url": "git+https://github.com/woostack-labs/pi-btw.git"
   },
   "files": [
     "index.ts",
